@@ -3,4 +3,4 @@ kind: Kustomization
 
 images:
   - name: ghcr.io/techarohq/anubis
-    newTag: v1.23.1
+    newTag: v1.29.1@sha256:077444e53e9b6b92ed8c6a71074b5327911109a6a8e1c87b57aa8ef03919f76d
